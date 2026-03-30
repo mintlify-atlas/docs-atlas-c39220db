@@ -1,0 +1,51 @@
+{
+  "projectType": "frontend",
+  "projectName": "Sky AI Forecast",
+  "projectDescription": "A browser-based weather app that lets users search any city and view current conditions, 24-hour hourly forecasts, and a 16-day outlook powered by the free Open-Meteo API.",
+  "theme": "willow",
+  "primaryColor": "#007bff",
+  "lightColor": "#e8f4ff",
+  "darkColor": "#0056c7",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": ["introduction", "quickstart"]
+          },
+          {
+            "group": "Features",
+            "pages": ["features/city-search", "features/current-weather", "features/hourly-forecast", "features/16-day-outlook"]
+          },
+          {
+            "group": "Customization",
+            "pages": ["customization/styling", "customization/weather-icons"]
+          },
+          {
+            "group": "Reference",
+            "pages": ["reference/open-meteo-api", "reference/weather-codes", "reference/faq"]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "City search with geocoding (supports worldwide locations)",
+    "Current weather: temperature and humidity",
+    "24-hour hourly temperature and condition forecast",
+    "16-day daily outlook with high temperatures",
+    "Animated sun/rain logo that reacts on hover",
+    "Zero dependencies — pure HTML, CSS, and vanilla JavaScript",
+    "Uses the free Open-Meteo API (no API key required)"
+  ],
+  "publicApiSurface": [
+    "showCurrent() — renders current weather card",
+    "show24h() — renders the 24-hour hourly forecast list",
+    "show30d() — renders the 16-day daily outlook list",
+    "getWeatherIcon(code) — maps WMO weather code to a Lucide icon HTML string",
+    "GET https://geocoding-api.open-meteo.com/v1/search — city geocoding",
+    "GET https://api.open-meteo.com/v1/forecast — weather forecast data"
+  ]
+}
